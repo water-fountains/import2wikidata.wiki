@@ -11,7 +11,10 @@ F:\import2wikidata> pip install jupyterlab
          cwd: C:\Users\hauser\AppData\Local\Temp\pip-install-tuu1dov8\pywinpty\
     Complete output (161 lines):
     Compiling C:\Users\hauser\AppData\Local\Temp\easy_install-6am0a8t4\Cython-0.29.13\Cython\Plex\Scanners.py because it changed.
+
+
 ...
+
       File "c:\program files\python38\lib\site-packages\setuptools\command\easy_install.py", line 1146, in run_setup
         raise DistutilsError("Setup script exited with %s" % (v.args[0],))
     distutils.errors.DistutilsError: Setup script exited with error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual C++ Build Tools": https://visualstudio.microsoft.com/downloads/
