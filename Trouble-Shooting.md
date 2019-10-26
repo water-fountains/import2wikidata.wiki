@@ -15,10 +15,10 @@ F:\import2wikidata> pip install jupyterlab
 
 ...
 
-      File "c:\program files\python38\lib\site-packages\setuptools\command\easy_install.py", line 1146, in run_setup
+`      File "c:\program files\python38\lib\site-packages\setuptools\command\easy_install.py", line 1146, in run_setup
         raise DistutilsError("Setup script exited with %s" % (v.args[0],))
     distutils.errors.DistutilsError: Setup script exited with error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual C++ Build Tools": https://visualstudio.microsoft.com/downloads/
-    ----------------------------------------
+    -------------------
 ERROR: Command errored out with exit status 1: python setup.py egg_info Check the logs for full command output.
 
 F:\import2wikidata>`
