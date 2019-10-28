@@ -36,3 +36,5 @@ on stretch, python2.7 is still the default
 https://stackoverflow.com/questions/38249961/install-pip-for-python-3-5
 
  sudo python3.5 /usr/lib/python3/dist-packages/setuptools/command/easy_install.py pip
+
+ pip3 install jupyterlab
