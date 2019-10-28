@@ -38,3 +38,9 @@ https://stackoverflow.com/questions/38249961/install-pip-for-python-3-5
  sudo python3.5 /usr/lib/python3/dist-packages/setuptools/command/easy_install.py pip
 
  pip3 install jupyterlab
+
+# bash: jupyter: command not found
+## Debian: hauser@armin2:~/workspace/import2wikidata$ jupyter notebook
+ bash: jupyter: command not found
+## Solution
+a
