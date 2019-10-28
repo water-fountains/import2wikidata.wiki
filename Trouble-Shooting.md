@@ -34,3 +34,5 @@ t.b.d.  - installing the Visualstudio didn't help
 on stretch, python2.7 is still the default
 ## Solution
 https://stackoverflow.com/questions/38249961/install-pip-for-python-3-5
+
+ sudo python3.5 /usr/lib/python3/dist-packages/setuptools/command/easy_install.py pip
