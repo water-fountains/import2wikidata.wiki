@@ -28,3 +28,9 @@ F:\import2wikidata>`
 ## Solution 
 
 t.b.d.  - installing the Visualstudio didn't help
+
+# bash: pip: command not found
+## Debian
+on stretch, python2.7 is still the default
+## Solution
+https://stackoverflow.com/questions/38249961/install-pip-for-python-3-5
