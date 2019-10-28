@@ -43,4 +43,4 @@ https://stackoverflow.com/questions/38249961/install-pip-for-python-3-5
 ## Debian: hauser@armin2:~/workspace/import2wikidata$ jupyter notebook
  bash: jupyter: command not found
 ## Solution
-a
+ hauser@armin2:~/workspace/import2wikidata$ /home/hauser/.local/bin/jupyter notebook
