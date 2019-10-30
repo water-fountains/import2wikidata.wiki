@@ -67,3 +67,15 @@ or
  bash: jupyter: command not found
 ## Solution
  hauser@armin2:~/workspace/import2wikidata$ /home/hauser/.local/bin/jupyter notebook
+
+# Jupyter Notebook with Python 3.8 - NotImplementedError
+## raise NotImplementedError
+
+  File "c:\program files\python38\lib\asyncio\events.py", line 501, in add_reader
+    raise NotImplementedError
+
+## Solution
+https://stackoverflow.com/questions/58422817/jupyter-notebook-with-python-3-8-notimplementederror
+
+/c/progscyg/Python38/lib/site-packages/tornado/platform $ cp asyncio.py asyncio.py.orig
+
