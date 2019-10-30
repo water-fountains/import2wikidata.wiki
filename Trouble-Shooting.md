@@ -79,7 +79,7 @@ https://stackoverflow.com/questions/58422817/jupyter-notebook-with-python-3-8-no
 
 /c/progscyg/Python38/lib/site-packages/tornado/platform $ cp asyncio.py asyncio.py.orig
 
-# 
+# Jupyter Kernel Error
 ##   File "c:\program files\python38\lib\site-packages\jupyter_core\paths.py", line 359, in win32_restrict_file_to_user
     import win32api
 ImportError: DLL load failed while importing win32api: Das angegebene Modul wurde nicht gefunden.
