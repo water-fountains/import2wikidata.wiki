@@ -25,6 +25,8 @@ ERROR: Command errored out with exit status 1: python setup.py egg_info Check th
 
 F:\import2wikidata>`
 
+same happens with `pip install gastrodon`
+
 ## Solution 
 
 t.b.d.  - installing the Visualstudio didn't help
