@@ -29,6 +29,8 @@ F:\import2wikidata>`
 
 t.b.d.  - installing the Visualstudio didn't help
 
+https://www.scivision.dev/python-windows-visual-c-14-required/
+
 # bash: pip: command not found
 ## Debian
 on stretch, python2.7 is still the default
