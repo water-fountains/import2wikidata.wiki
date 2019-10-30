@@ -33,6 +33,15 @@ t.b.d.  - installing the Visualstudio didn't help
 
 https://www.scivision.dev/python-windows-visual-c-14-required/
 
+From https://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib  got matplotlib-3.1.1-cp38-cp38-win_amd64.whl
+
+as per https://stackoverflow.com/questions/762292/matplotlib-build-problem-error-c1083-cannot-open-include-file-ft2build-h
+
+did 
+
+ f/myD_pythonStuff $ pip3 install matplotlib-3.1.1-cp38-cp38-win_amd64.whl
+
+
 # bash: pip: command not found
 ## Debian
 on stretch, python2.7 is still the default
