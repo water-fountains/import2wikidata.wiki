@@ -87,3 +87,16 @@ ImportError: DLL load failed while importing win32api: Das angegebene Modul wurd
 ## Solution
 ?
 https://github.com/jupyter/notebook/issues/4909  didn't help
+
+==> trying python 3.7
+
+
+# python 3.7 
+## cannot import name 'GenericMeta' from 'typing' 
+ImportError: cannot import name 'GenericMeta' from 'typing' (c:\users\hauser\appdata\local\programs\python\python37\lib\typing.py)
+
+## Solution
+?
+https://github.com/hsolbrig/PyShEx/issues/17
+
+==> trying python 3.6
