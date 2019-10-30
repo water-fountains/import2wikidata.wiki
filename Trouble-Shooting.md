@@ -86,3 +86,4 @@ ImportError: DLL load failed while importing win32api: Das angegebene Modul wurd
 
 ## Solution
 ?
+https://github.com/jupyter/notebook/issues/4909  didn't help
